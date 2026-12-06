@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.asm linguist-language=Assembly
+paper/results/* linguist-generated=true
+src/fpudirect/kernels.json linguist-generated=true
