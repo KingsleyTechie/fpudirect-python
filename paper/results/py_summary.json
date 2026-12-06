@@ -1,0 +1,225 @@
+{
+ "p1": [
+  {
+   "dataset": "Infusion increments, 0.1 mL",
+   "method": "Python for loop",
+   "kind": "interpreter, double",
+   "value": "999999.9998389754",
+   "abs_error": 0.0001610246254131198,
+   "ulp_error": 1383191.0,
+   "ns_per_element": 16.778065400001196
+  },
+  {
+   "dataset": "Infusion increments, 0.1 mL",
+   "method": "built in sum()",
+   "kind": "interpreter, compensated",
+   "value": "1000000.0",
+   "abs_error": 0.0,
+   "ulp_error": 0.0,
+   "ns_per_element": 6.053261699997847
+  },
+  {
+   "dataset": "Infusion increments, 0.1 mL",
+   "method": "math.fsum",
+   "kind": "exact, then rounded",
+   "value": "1000000.0",
+   "abs_error": 0.0,
+   "ulp_error": 0.0,
+   "ns_per_element": 8.72540929999559
+  },
+  {
+   "dataset": "Infusion increments, 0.1 mL",
+   "method": "numpy.sum",
+   "kind": "pairwise, SIMD",
+   "value": "1000000.0",
+   "abs_error": 0.0,
+   "ulp_error": 0.0,
+   "ns_per_element": 0.9619018999956097
+  },
+  {
+   "dataset": "Infusion increments, 0.1 mL",
+   "method": "Numba loop",
+   "kind": "LLVM JIT, double",
+   "value": "999999.9998389754",
+   "abs_error": 0.0001610246254131198,
+   "ulp_error": 1383191.0,
+   "ns_per_element": 1.1947017000011328
+  },
+  {
+   "dataset": "Infusion increments, 0.1 mL",
+   "method": "ctypes C double",
+   "kind": "native, SSE2 double",
+   "value": "999999.9998389754",
+   "abs_error": 0.0001610246254131198,
+   "ulp_error": 1383191.0,
+   "ns_per_element": 1.1872351999954844
+  },
+  {
+   "dataset": "Infusion increments, 0.1 mL",
+   "method": "ctypes C long double",
+   "kind": "native, x87 80 bit",
+   "value": "1000000.0000000871",
+   "abs_error": 8.707866072654724e-08,
+   "ulp_error": 748.0,
+   "ns_per_element": 1.3324205999992955
+  },
+  {
+   "dataset": "Infusion increments, 0.1 mL",
+   "method": "cffi C long double",
+   "kind": "native, x87 80 bit",
+   "value": "1000000.0000000871",
+   "abs_error": 8.707866072654724e-08,
+   "ulp_error": 748.0,
+   "ns_per_element": 1.3117584999974952
+  },
+  {
+   "dataset": "Infusion increments, 0.1 mL",
+   "method": "direct SSE2 code",
+   "kind": "machine code, 53 bit",
+   "value": "999999.9998389754",
+   "abs_error": 0.0001610246254131198,
+   "ulp_error": 1383191.0,
+   "ns_per_element": 1.1565655000026709
+  },
+  {
+   "dataset": "Infusion increments, 0.1 mL",
+   "method": "direct x87 code",
+   "kind": "machine code, 64 bit",
+   "value": "1000000.0000000871",
+   "abs_error": 8.707866072654724e-08,
+   "ulp_error": 748.0,
+   "ns_per_element": 1.3241626000024098
+  },
+  {
+   "dataset": "Drug doses, lognormal mg",
+   "method": "Python for loop",
+   "kind": "interpreter, double",
+   "value": "331130055.3977034",
+   "abs_error": 4.649162292480469e-06,
+   "ulp_error": 78.0,
+   "ns_per_element": 16.14710589999504
+  },
+  {
+   "dataset": "Drug doses, lognormal mg",
+   "method": "built in sum()",
+   "kind": "interpreter, compensated",
+   "value": "331130055.39769876",
+   "abs_error": 0.0,
+   "ulp_error": 0.0,
+   "ns_per_element": 6.3513845999978
+  },
+  {
+   "dataset": "Drug doses, lognormal mg",
+   "method": "math.fsum",
+   "kind": "exact, then rounded",
+   "value": "331130055.39769876",
+   "abs_error": 0.0,
+   "ulp_error": 0.0,
+   "ns_per_element": 19.238371599999482
+  },
+  {
+   "dataset": "Drug doses, lognormal mg",
+   "method": "numpy.sum",
+   "kind": "pairwise, SIMD",
+   "value": "331130055.39769876",
+   "abs_error": 0.0,
+   "ulp_error": 0.0,
+   "ns_per_element": 0.855113599999413
+  },
+  {
+   "dataset": "Drug doses, lognormal mg",
+   "method": "Numba loop",
+   "kind": "LLVM JIT, double",
+   "value": "331130055.3977034",
+   "abs_error": 4.649162292480469e-06,
+   "ulp_error": 78.0,
+   "ns_per_element": 1.171843299999864
+  },
+  {
+   "dataset": "Drug doses, lognormal mg",
+   "method": "ctypes C double",
+   "kind": "native, SSE2 double",
+   "value": "331130055.3977034",
+   "abs_error": 4.649162292480469e-06,
+   "ulp_error": 78.0,
+   "ns_per_element": 1.1723430000017743
+  },
+  {
+   "dataset": "Drug doses, lognormal mg",
+   "method": "ctypes C long double",
+   "kind": "native, x87 80 bit",
+   "value": "331130055.39769876",
+   "abs_error": 0.0,
+   "ulp_error": 0.0,
+   "ns_per_element": 1.329866500003618
+  },
+  {
+   "dataset": "Drug doses, lognormal mg",
+   "method": "cffi C long double",
+   "kind": "native, x87 80 bit",
+   "value": "331130055.39769876",
+   "abs_error": 0.0,
+   "ulp_error": 0.0,
+   "ns_per_element": 1.3496685000006892
+  },
+  {
+   "dataset": "Drug doses, lognormal mg",
+   "method": "direct SSE2 code",
+   "kind": "machine code, 53 bit",
+   "value": "331130055.3977034",
+   "abs_error": 4.649162292480469e-06,
+   "ulp_error": 78.0,
+   "ns_per_element": 1.279190100001415
+  },
+  {
+   "dataset": "Drug doses, lognormal mg",
+   "method": "direct x87 code",
+   "kind": "machine code, 64 bit",
+   "value": "331130055.39769876",
+   "abs_error": 0.0,
+   "ulp_error": 0.0,
+   "ns_per_element": 1.3892988000009154
+  }
+ ],
+ "p3": {
+  "n": 100000,
+  "cg_enclosed_of_2000": 1500,
+  "cg_interval_enclosed_of_2000": 2000,
+  "cg_interval_width_ulps_mean": 3.27608,
+  "cg_interval_width_ulps_max": 8.0,
+  "time_nearest_us_per_patient": 0.213745799999856,
+  "time_interval_us_per_patient": 5.743372740000154,
+  "bsa_enclosed_of_2000": 2000,
+  "cg_width_ulps_mean": 1.39347,
+  "cg_width_ulps_max": 7.0,
+  "bsa_width_ulps_mean": 2.08524,
+  "bsa_width_ulps_max": 3.0,
+  "numpy_sqrt_differs_up_vs_down_share": 0.99996,
+  "runtime_up": "0x1.5555555555556p-2",
+  "runtime_down": "0x1.5555555555555p-2",
+  "folded_up": "0x1.5555555555555p-2",
+  "folded_down": "0x1.5555555555555p-2",
+  "eval_up": "0x1.5555555555556p-2",
+  "sqrt2_up": "0x1.6a09e667f3bcdp+0",
+  "sqrt2_down": "0x1.6a09e667f3bccp+0",
+  "dis_folded": "162           RESUME                   0\n              RETURN_CONST             1 (0.3333333333333333)\n",
+  "cg_share_up_differs": 0.86651,
+  "mxcsr_after": "0x1fa2"
+ },
+ "fsqrt_mismatch_of_1e6": 232,
+ "p5": {
+  "fsin_sweep_max_ulp": 609011988063165.0,
+  "fsin_sweep_median_ulp": 185855709247.79208,
+  "libm_sweep_max_ulp": 0.49940736158311305,
+  "fsqrt_max_ulp": 0.4992312229001068
+ },
+ "env": {
+  "python": "3.13.18",
+  "numpy": "2.5.3",
+  "numba": "0.68.1",
+  "cffi": "2.1.1",
+  "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+  "machine": "x86_64"
+ },
+ "runtime_s": 13.466018438339233
+}

@@ -1,0 +1,16 @@
+[
+ {
+  "mode": "Numba, Python operators",
+  "checked": 8000,
+  "enclosed": 1122,
+  "degenerate": 92458,
+  "runtime_ms": 6.692889999953877
+ },
+ {
+  "mode": "Numba, machine code operations",
+  "checked": 8000,
+  "enclosed": 8000,
+  "degenerate": 285,
+  "runtime_ms": 9.78419400007624
+ }
+]

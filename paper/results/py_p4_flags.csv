@@ -1,0 +1,22 @@
+case,path,result,hardware_flags
+"BMI with weight recorded as 0 kg, divided the wrong way: height / weight",Python float,ZeroDivisionError,none
+"BMI with weight recorded as 0 kg, divided the wrong way: height / weight",NumPy,np.float64(inf),divide by zero
+"BMI with weight recorded as 0 kg, divided the wrong way: height / weight",direct SSE2,inf,divide by zero
+0 / 0 (missing value coded as zero),Python float,ZeroDivisionError,none
+0 / 0 (missing value coded as zero),NumPy,np.float64(nan),invalid
+0 / 0 (missing value coded as zero),direct SSE2,nan,invalid
+Overflow: product of two large intermediate values,Python float,inf,overflow
+Overflow: product of two large intermediate values,NumPy,np.float64(inf),overflow
+Overflow: product of two large intermediate values,direct SSE2,inf,overflow
+Underflow: product of two tiny likelihoods,Python float,0.0,underflow
+Underflow: product of two tiny likelihoods,NumPy,np.float64(0.0),underflow
+Underflow: product of two tiny likelihoods,direct SSE2,0.0,underflow
+"Underflow, constants folded by the compiler: 1e-200 * 1e-200",Python float,0.0,none
+"Underflow, constants folded by the compiler: 1e-200 * 1e-200",NumPy,n/a,none
+"Underflow, constants folded by the compiler: 1e-200 * 1e-200",direct SSE2,n/a,none
+Square root of a negative corrected value,Python float,ValueError,invalid
+Square root of a negative corrected value,NumPy,np.float64(nan),invalid
+Square root of a negative corrected value,direct SSE2,nan,invalid (x87)
+exp(1000) in a logistic risk model,Python float,OverflowError,overflow
+exp(1000) in a logistic risk model,NumPy,np.float64(inf),overflow
+exp(1000) in a logistic risk model,direct SSE2,n/a,none
