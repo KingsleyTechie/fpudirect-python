@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "fpudirect: direct floating point unit access for Python"
+abstract: >-
+  Direct access to the x86-64 floating point unit from Python: IEEE 754
+  exception flags, directed rounding, interval arithmetic and x87 extended
+  precision, through executable memory and ctypes, without a C compiler.
+type: software
+license: MIT
+version: 1.0.0
+date-released: 2026-12-06
+repository-code: "https://github.com/KingsleyTechie/fpudirect-python"
+keywords:
+  - floating point
+  - IEEE 754
+  - Python
+  - ctypes
+  - interval arithmetic
+  - x87
+  - MXCSR
+authors:
+  - family-names: Ndeekor
+    given-names: Clement Barisua
+    email: clement.ndeekor@uniport.edu.ng
+    affiliation: "Department of Computer Science, University of Port Harcourt"
+  - family-names: Ugwumba
+    given-names: Nnaemeka Kingsley
+    email: nnaemeka_ugwumba@uniport.edu.ng
+    affiliation: "Department of Computer Science, University of Port Harcourt"
+preferred-citation:
+  type: article
+  title: >-
+    Reaching the Floating Point Unit from Python: Executable Memory, ctypes and
+    Numba for Extended Precision, Rounding Control and Exception Detection in
+    Medical Computation
+  authors:
+    - family-names: Ndeekor
+      given-names: Clement Barisua
+    - family-names: Ugwumba
+      given-names: Nnaemeka Kingsley
+  year: 2026
+  institution:
+    name: "Department of Computer Science, Faculty of Computing, University of Port Harcourt"

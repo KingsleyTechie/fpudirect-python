@@ -1,0 +1,25 @@
+# Byte code and caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Packaging
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+
+# Native build products of the paper artifact
+paper/native/*.so
+paper/results/*.png
+
+# NASM intermediates
+asm/*.bin
+
+# IDEs and OS files
+.idea/
+.vscode/
+.DS_Store
