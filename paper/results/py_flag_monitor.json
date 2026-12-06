@@ -1,0 +1,50 @@
+[
+ {
+  "policy": "no checks",
+  "faulty_batches": 640,
+  "flagged": 0,
+  "missed": 640,
+  "false_alarms": 0,
+  "ms": 19.8
+ },
+ {
+  "policy": "explicit numpy.isfinite check",
+  "faulty_batches": 640,
+  "flagged": 454,
+  "missed": 186,
+  "false_alarms": 0,
+  "ms": 20.9
+ },
+ {
+  "policy": "hardware flags once per batch",
+  "faulty_batches": 640,
+  "flagged": 0,
+  "missed": 640,
+  "false_alarms": 0,
+  "ms": 20.2
+ },
+ {
+  "policy": "numpy.errstate(all='call') callback",
+  "faulty_batches": 640,
+  "flagged": 309,
+  "missed": 331,
+  "false_alarms": 0,
+  "ms": 18.4
+ },
+ {
+  "policy": "Python exceptions only (try/except)",
+  "faulty_batches": 640,
+  "flagged": 309,
+  "missed": 331,
+  "false_alarms": 0,
+  "ms": 439.6
+ },
+ {
+  "policy": "Python exceptions plus hardware flags per batch",
+  "faulty_batches": 640,
+  "flagged": 309,
+  "missed": 331,
+  "false_alarms": 0,
+  "ms": 455.8
+ }
+]

@@ -1,0 +1,6 @@
+path,ns_per_call
+math.fabs (built in C function),53.803529999925104
+"ctypes, injected machine code",347.7047799998445
+"ctypes, shared library",353.97245000012845
+"cffi ABI mode, shared library",209.07128000004604
+Numba compiled function,139.51279499991642

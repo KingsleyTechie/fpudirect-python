@@ -1,0 +1,92 @@
+{
+ "rows": [
+  {
+   "function": "x * 1.1 (operator)",
+   "library": "Python math",
+   "share_mode_changes_result": 1.0,
+   "share_enclosed": 1.0
+  },
+  {
+   "function": "x * 1.1 (operator)",
+   "library": "NumPy",
+   "share_mode_changes_result": 1.0,
+   "share_enclosed": 1.0
+  },
+  {
+   "function": "x / 3.0 (operator)",
+   "library": "Python math",
+   "share_mode_changes_result": 0.6605,
+   "share_enclosed": 1.0
+  },
+  {
+   "function": "x / 3.0 (operator)",
+   "library": "NumPy",
+   "share_mode_changes_result": 0.6605,
+   "share_enclosed": 1.0
+  },
+  {
+   "function": "sqrt",
+   "library": "Python math",
+   "share_mode_changes_result": 1.0,
+   "share_enclosed": 1.0
+  },
+  {
+   "function": "sqrt",
+   "library": "NumPy",
+   "share_mode_changes_result": 1.0,
+   "share_enclosed": 1.0
+  },
+  {
+   "function": "exp",
+   "library": "Python math",
+   "share_mode_changes_result": 0.985,
+   "share_enclosed": 0.9845
+  },
+  {
+   "function": "exp",
+   "library": "NumPy",
+   "share_mode_changes_result": 0.0,
+   "share_enclosed": 0.0
+  },
+  {
+   "function": "log",
+   "library": "Python math",
+   "share_mode_changes_result": 1.0,
+   "share_enclosed": 1.0
+  },
+  {
+   "function": "log",
+   "library": "NumPy",
+   "share_mode_changes_result": 0.0,
+   "share_enclosed": 0.0
+  },
+  {
+   "function": "sin",
+   "library": "Python math",
+   "share_mode_changes_result": 0.0,
+   "share_enclosed": 0.0
+  },
+  {
+   "function": "sin",
+   "library": "NumPy",
+   "share_mode_changes_result": 0.0,
+   "share_enclosed": 0.0
+  },
+  {
+   "function": "pow(x, 0.75)",
+   "library": "Python math",
+   "share_mode_changes_result": 0.984,
+   "share_enclosed": 0.984
+  },
+  {
+   "function": "pow(x, 0.75)",
+   "library": "NumPy",
+   "share_mode_changes_result": 0.0,
+   "share_enclosed": 0.0
+  }
+ ],
+ "threads": {
+  "worker": 2,
+  "main": 2
+ }
+}

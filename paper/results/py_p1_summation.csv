@@ -1,0 +1,21 @@
+dataset,method,kind,value,abs_error,ulp_error,ns_per_element
+"Infusion increments, 0.1 mL",Python for loop,"interpreter, double",999999.9998389754,0.0001610246254131198,1383191.0,16.778065400001196
+"Infusion increments, 0.1 mL",built in sum(),"interpreter, compensated",1000000.0,0.0,0.0,6.053261699997847
+"Infusion increments, 0.1 mL",math.fsum,"exact, then rounded",1000000.0,0.0,0.0,8.72540929999559
+"Infusion increments, 0.1 mL",numpy.sum,"pairwise, SIMD",1000000.0,0.0,0.0,0.9619018999956097
+"Infusion increments, 0.1 mL",Numba loop,"LLVM JIT, double",999999.9998389754,0.0001610246254131198,1383191.0,1.1947017000011328
+"Infusion increments, 0.1 mL",ctypes C double,"native, SSE2 double",999999.9998389754,0.0001610246254131198,1383191.0,1.1872351999954844
+"Infusion increments, 0.1 mL",ctypes C long double,"native, x87 80 bit",1000000.0000000871,8.707866072654724e-08,748.0,1.3324205999992955
+"Infusion increments, 0.1 mL",cffi C long double,"native, x87 80 bit",1000000.0000000871,8.707866072654724e-08,748.0,1.3117584999974952
+"Infusion increments, 0.1 mL",direct SSE2 code,"machine code, 53 bit",999999.9998389754,0.0001610246254131198,1383191.0,1.1565655000026709
+"Infusion increments, 0.1 mL",direct x87 code,"machine code, 64 bit",1000000.0000000871,8.707866072654724e-08,748.0,1.3241626000024098
+"Drug doses, lognormal mg",Python for loop,"interpreter, double",331130055.3977034,4.649162292480469e-06,78.0,16.14710589999504
+"Drug doses, lognormal mg",built in sum(),"interpreter, compensated",331130055.39769876,0.0,0.0,6.3513845999978
+"Drug doses, lognormal mg",math.fsum,"exact, then rounded",331130055.39769876,0.0,0.0,19.238371599999482
+"Drug doses, lognormal mg",numpy.sum,"pairwise, SIMD",331130055.39769876,0.0,0.0,0.855113599999413
+"Drug doses, lognormal mg",Numba loop,"LLVM JIT, double",331130055.3977034,4.649162292480469e-06,78.0,1.171843299999864
+"Drug doses, lognormal mg",ctypes C double,"native, SSE2 double",331130055.3977034,4.649162292480469e-06,78.0,1.1723430000017743
+"Drug doses, lognormal mg",ctypes C long double,"native, x87 80 bit",331130055.39769876,0.0,0.0,1.329866500003618
+"Drug doses, lognormal mg",cffi C long double,"native, x87 80 bit",331130055.39769876,0.0,0.0,1.3496685000006892
+"Drug doses, lognormal mg",direct SSE2 code,"machine code, 53 bit",331130055.3977034,4.649162292480469e-06,78.0,1.279190100001415
+"Drug doses, lognormal mg",direct x87 code,"machine code, 64 bit",331130055.39769876,0.0,0.0,1.3892988000009154
